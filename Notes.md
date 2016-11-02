@@ -5,4 +5,6 @@
 * Build to a single output file
 
 Jasmine:
-npm install @types/jasmine --save-dev
+
+    ??? npm install @types/jasmine --save-dev
+    better? typings install jasmine --source dt --save-dev --global
