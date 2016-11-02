@@ -6,5 +6,8 @@
 
 Jasmine:
 
+* Typings:
     ??? npm install @types/jasmine --save-dev
     better? typings install jasmine --source dt --save-dev --global
+
+* Might have been better to do this before going single-file
