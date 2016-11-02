@@ -3,3 +3,6 @@
 * Convert individual JS files to minimally valid typescript, starting with leaf nodes
 * Add more type annotations and take advantage of features like arrow functions
 * Build to a single output file
+
+Jasmine:
+npm install @types/jasmine --save-dev
